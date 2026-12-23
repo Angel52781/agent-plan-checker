@@ -1,0 +1,17 @@
+{
+  "schema": "agent-plan-check.v1",
+  "workPackages": [
+    {
+      "id": "build",
+      "objective": "Implement the feature",
+      "dependsOn": []
+    },
+    {
+      "id": "review",
+      "objective": "Review the change",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  ]
+}

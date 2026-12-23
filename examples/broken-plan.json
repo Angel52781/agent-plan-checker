@@ -1,0 +1,26 @@
+{
+  "schema": "agent-plan-check.v1",
+  "workPackages": [
+    {
+      "id": "build",
+      "objective": "",
+      "dependsOn": [
+        "review",
+        "review",
+        "missing"
+      ]
+    },
+    {
+      "id": "review",
+      "objective": "Review",
+      "dependsOn": [
+        "build"
+      ]
+    },
+    {
+      "id": "build",
+      "objective": "Duplicate",
+      "dependsOn": []
+    }
+  ]
+}
